@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PriceRadar options</title><link rel="stylesheet" href="styles.css"></head>
+<body class="opts">
+  <h1>PriceRadar options</h1>
+  <form id="f">
+    <label for="server">Server URL</label>
+    <input id="server" type="url" placeholder="https://radar.example.com" required>
+    <label for="token">API token</label>
+    <input id="token" type="password" autocomplete="off" placeholder="pr_..." required>
+    <p class="muted small">Create a token in PriceRadar under Settings. It is stored only in this browser profile and sent only to the server above.</p>
+    <button class="primary" type="submit">Save and grant access</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

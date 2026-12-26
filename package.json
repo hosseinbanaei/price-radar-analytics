@@ -1,0 +1,15 @@
+{
+  "name": "price-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Price monitoring and market analytics platform",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server/main.mjs",
+    "migrate": "node --env-file-if-exists=.env server/cli.mjs migrate",
+    "seed": "node --env-file-if-exists=.env server/cli.mjs seed",
+    "test": "node --test --test-concurrency=1 \"test/*.test.mjs\""
+  }
+}

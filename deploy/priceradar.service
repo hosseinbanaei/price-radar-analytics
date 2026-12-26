@@ -1,0 +1,17 @@
+# systemd unit for running without Docker. Copy the project to /opt/priceradar.
+[Unit]
+Description=PriceRadar
+After=network.target
+
+[Service]
+User=priceradar
+WorkingDirectory=/opt/priceradar
+EnvironmentFile=/opt/priceradar/.env
+ExecStart=/usr/bin/node server/main.mjs
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/priceradar/data
+
+[Install]
+WantedBy=multi-user.target
